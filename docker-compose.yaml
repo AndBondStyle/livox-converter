@@ -1,0 +1,5 @@
+services:
+  ros:
+    image: registry.robotics-lab.ru/ros-demo:v2
+    ports: [8765:8765]
+    volumes: [".:/src"]
